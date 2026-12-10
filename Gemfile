@@ -8,5 +8,5 @@ group :test do
   gem "simplecov", "~> 1.3.2"
   gem "simplecov-rcov", "~> 0.3.7"
   gem "rake", "~> 13.4"
-  gem "test-unit", "~> 3.7"
+  gem "test-unit", "~> 3.8"
 end
